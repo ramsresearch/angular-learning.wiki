@@ -30,6 +30,8 @@ Represents a section of UI (template, style and business logic)
 
 - Each components has its own template(html), business logic(ts) and style (optional)
 
+## start from module 16
+
 
 
 
