@@ -11,6 +11,32 @@ TypeScript is superset of JavaScript.
 - Strong Typing
 - More features than JS like Types, Classes, Interfaces, etc
 
+## How Angular app work?
+
+- main.ts if the first code to start an angular app
+
+- main.ts bootstraps AppModule(root module of the App)
+
+- AppModules loads the App Component(root component of the App)
+
+- Root Component(AppComponent) has the root component as 'app-root' and that is used in the index.html
+
+- **AppComponent** is the root component. All other components are nested to it
+
+- **AppModule** is the root module and it gets bootstraped when an app starts(main.ts gets executed)
+
+## Component
+Represents a section of UI (template, style and business logic)
+
+- Each components has its own template(html), business logic(ts) and style (optional)
+
+
+
+
+
+
+
+
 
 
 
