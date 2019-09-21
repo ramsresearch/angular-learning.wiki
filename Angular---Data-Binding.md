@@ -25,3 +25,11 @@
 
 - Property binding doesn't set value to the property in html tag **instead it directly sets the value of the attribute in HTML DOM element**
 
+## Event Binding
+- All html events are available to bind. onClick, onMouseEnter, onMouseExit etc.
+- When we bind we use the **html event name without 'on' 
+```
+// we use 'click' not onClick
+<button (click)="getNames()">Get Names</button>
+```
+
