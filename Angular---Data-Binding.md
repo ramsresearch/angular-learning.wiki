@@ -23,5 +23,5 @@
 
 ## Property Binding
 
-- Property binding doesn't set value to property in html tag **instead it directly sets the value of the attribute in HTML DOM element**
+- Property binding doesn't set value to the property in html tag **instead it directly sets the value of the attribute in HTML DOM element**
 
