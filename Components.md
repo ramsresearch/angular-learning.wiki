@@ -10,3 +10,12 @@
 -Types of data-binding: **Event Binding**, **Property Binding** and **Two way Binding**
 - Template can use **pipes**
 
+## Component Selectors
+- A component selector can be a tag, attribute, class
+
+```
+@Component({selector:'app-server',...}) - tag
+@Component({selector:'[app-server]',...}) - attribute
+```
+
+
