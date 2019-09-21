@@ -27,7 +27,7 @@
 
 ## Event Binding
 - All html events are available to bind. onClick, onMouseEnter, onMouseExit etc.
-- When we bind we use the **html event name without 'on' 
+- When we bind we use the **html event name without 'on'**
 ```
 // we use 'click' not onClick
 <button (click)="getNames()">Get Names</button>
