@@ -16,6 +16,14 @@
 ```
 @Component({selector:'app-server',...}) - tag
 @Component({selector:'[app-server]',...}) - attribute
+@Component({selector:'.app-server',...}) - class
+
+Usage:
+
+<app-server></app-server> -- tag
+<div app-server></div> -- attribute
+<div class='app-server'></div> -- class
+
 ```
 
 
