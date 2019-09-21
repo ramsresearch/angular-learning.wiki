@@ -23,3 +23,13 @@
 
 - Unlike structural directives, attribute directives don't add/remove elements to DOM. They only change properties of the element.
 
+## ngStyle Directive
+
+```
+<p [ngStyle]="{backgroundColor:getColor()}">Welcome to the World!</p>
+
+getColor() - dynamically gets color from view logic
+
+```
+
+- ** [ngStyle] - ngStyle is a attribute directive. It has a property named 'ngStyle' so here we are binding to the propety 'ngStyle' of 'ngStyle' attribute directive**.
