@@ -33,3 +33,13 @@
 ```
 
 - **[ngStyle] - ngStyle is a attribute directive. It has a property named 'ngStyle' so here we are binding to the propety 'ngStyle' of 'ngStyle' attribute directive**.
+
+## ngClass
+
+- Adds or removes 'class' to elements based on **condition**
+
+```
+<p [ngClass]="{showMessage: messageCount > 0}">You received a message</p>
+
+// 'showMessage' class is added to the emelement if the messageCount > 0
+```
