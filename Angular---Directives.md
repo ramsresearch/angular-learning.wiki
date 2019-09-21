@@ -14,8 +14,8 @@
 
 ```
 <div *ngIf="statusEnabled; **else statusNotEnabled**">Status Enabled</div>
-**<ng-template #statusNotEnabled>
+<ng-template #statusNotEnabled>
 <p>Status is not enabled.</p>
-</ng-tempalate>**
+</ng-tempalate>
 ```
 
