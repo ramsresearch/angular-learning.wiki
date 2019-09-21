@@ -9,7 +9,7 @@
 - String Interpolation - {{ data }}
 - Property Binding - [property]="data"
 
-### React to (User) Events
+### React to (User) Events (Template -> View Logic)
 
 - Event Binding - (event)="expression"
 
