@@ -44,3 +44,12 @@
 **event.target.value** OR
 **(<HTMLInputElement>event.target).value** can be used to get the value of the event
 ```
+
+## Property and Event Binding
+
+- Property and Event binding can be done on **HTML Elements, Directives, Components**
+
+- HTML Elements - Native Properties(like disabled, innerText,etc) and Events(cick, blur, etc)
+- Directives - Custom Properties(ngStyle property of ngStyle directive) and Events
+- Components - Custom Properties and Events
+
