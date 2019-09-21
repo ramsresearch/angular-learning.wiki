@@ -16,6 +16,8 @@
 ### Two Way Binding 
 
 - [(ngModel)]="data"
+- you need to use **ngModel** to do two way data binding
+- to enable ngModel, you need to add **FormsModule** to **imports[]** in the **AppModule** and import it from **@angular/forms**
 
 ## String Interpolation
 
