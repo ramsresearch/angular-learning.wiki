@@ -17,3 +17,11 @@
 
 - [(ngModel)]="data"
 
+## String Interpolation
+
+- numbers, strings, expressions and function calls are allowed
+
+## Property Binding
+
+- Property binding doesn't set value to property in html tag **instead it directly sets the value of the attribute in HTML DOM element**
+
