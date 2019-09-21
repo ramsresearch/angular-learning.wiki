@@ -49,3 +49,11 @@
 ```
 <p *ngFor="let server of servers">server {{server.serverId}}</p>
 ```
+
+### Access the 'Index' of *ngFor
+
+- **index** is used to access the index of the ngFor
+
+```
+<p *ngFor="let server of servers; let i = index">server {{server.serverId}} is at {{i}} position</p>
+```
