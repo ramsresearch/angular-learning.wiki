@@ -19,3 +19,7 @@
 </ng-tempalate>
 ```
 
+## Attribute Directives
+
+- Unlike structural directives, attribute directives don't add/remove elements to DOM. They only change properties of the element.
+
