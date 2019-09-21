@@ -33,3 +33,12 @@
 <button (click)="getNames()">Get Names</button>
 ```
 
+## $event
+
+- $event can be used with event binding
+- it collects evet target, value and other properties when an event gets fired
+
+```
+**event.target.value** OR
+**(<HTMLInputElement>event.target).value** can be used to get the value of the event
+```
