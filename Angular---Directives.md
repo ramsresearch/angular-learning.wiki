@@ -43,3 +43,9 @@
 
 // 'showMessage' class is added to the emelement if the messageCount > 0
 ```
+
+## ngFor
+
+```
+<p *ngFor="let server of servers">server {{server.serverId}}</p>
+```
