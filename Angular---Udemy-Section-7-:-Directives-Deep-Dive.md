@@ -7,5 +7,5 @@
 
 ### Structural Directives
 
-- Looks like a normal HTML attribute but having a **(leadinng *)**
+- Looks like a normal HTML attribute but having a leading * 
 - Affext the whole area in the DOM (elements gets added/removed)
